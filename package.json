@@ -1,0 +1,22 @@
+{
+   "name": "ceylon-stays-chatbot",
+   "version": "1.0.0",
+   "description": "",
+   "main": "index.js",
+   "scripts": {
+      "dev": "concurrently \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+      "test": "echo \"Error: no test specified\" && exit 1",
+      "format": "prettier --write .",
+      "prepare": "husky"
+   },
+   "keywords": [],
+   "author": "",
+   "license": "ISC",
+   "type": "commonjs",
+   "devDependencies": {
+      "concurrently": "^10.0.7",
+      "husky": "^9.1.7",
+      "lint-staged": "^17.6.2",
+      "prettier": "^3.10.1"
+   }
+}
