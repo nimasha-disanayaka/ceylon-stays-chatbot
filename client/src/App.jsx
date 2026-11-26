@@ -50,11 +50,11 @@ export default function App() {
    return (
       <main className="mx-auto max-w-xl space-y-6 p-6">
          <header>
-            <h1 className="text-3xl font-bold text-slate-900">
+            <h1 className="text-3xl font-bold" style={{ color: '#0f172a' }}>
                Ceylon Stays Chatbot
             </h1>
-            <p className="mt-2 text-muted-foreground">
-               Ask about our sample stays, prices, and amenities.
+            <p className="mt-2 text-slate-600">
+               Ask about Ceylon Stays listings, guest capacity, and amenities.
             </p>
          </header>
 
