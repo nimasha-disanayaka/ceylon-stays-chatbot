@@ -1,0 +1,20 @@
+[
+   {
+      "name": "Ella Hill Stay",
+      "location": "Ella",
+      "pricePerNightLkr": 12500,
+      "amenities": ["Wi-Fi", "Breakfast"]
+   },
+   {
+      "name": "Kandy Lake Cottage",
+      "location": "Kandy",
+      "pricePerNightLkr": 10000,
+      "amenities": ["Wi-Fi", "Free parking"]
+   },
+   {
+      "name": "Mirissa Beach Room",
+      "location": "Mirissa",
+      "pricePerNightLkr": 14500,
+      "amenities": ["Air conditioning", "Free parking"]
+   }
+]
